@@ -1,0 +1,15 @@
+{
+  "name": "forms-toolkit",
+  "displayName": "Forms Toolkit",
+  "version": "1.0.0",
+  "description": "Curated skills for building professional, accessible web and fillable PDF forms (better-accessibility, form-cro, zod-validation-expert, shadcn, and pdf-forms).",
+  "author": {
+    "name": "mick-gsk",
+    "url": "https://github.com/mick-gsk"
+  },
+  "homepage": "https://github.com/mick-gsk/forms-toolkit-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mick-gsk/forms-toolkit-plugin"
+  }
+}
